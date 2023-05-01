@@ -3,7 +3,7 @@
 I felt that CSS was too plain for this project, so I wrote my code using ***SASS***. SASS is a compiled language, which is compiled into CSS. SASS makes writing CSS way faster and easier to read. It allows you to write less code than if you were using plain CSS.
 
 For Example...
-> In regular CSS:
+> In index.css (CSS):
 > ```css
 > body {
 >   background: red;
@@ -13,7 +13,7 @@ For Example...
 > }
 > ```
 
-> In SASS:
+> In index.scss (SASS):
 > ```scss
 > body {
 >   background: red;
