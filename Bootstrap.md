@@ -2,15 +2,15 @@
 
 We do not use this in our project at this time.
 
-### How to make a full-width container:
+### How to make a full-width container
 >```html
 ><div class="container-fluid"></div>
 >```
-### Add padding:
+### Add padding
 >```html
 ><div class="container-fluid pt-5"></div>
 >```
-### Button Types:
+### Buttons
 >```html
 ><button type="button" class="btn">Basic</button>
 ><button type="button" class="btn btn-primary">Primary</button>
@@ -62,5 +62,30 @@ We do not use this in our project at this time.
 ><button class="btn btn-primary" disabled>
 >  <span class="spinner-grow spinner-grow-sm"></span>
 >  Loading..
+></button>
+>```
+### Badges
+>```html
+><h1>Example heading <span class="badge bg-secondary">New</span></h1>
+>
+><span class="badge bg-primary">Primary</span>
+><span class="badge bg-secondary">Secondary</span>
+><span class="badge bg-success">Success</span>
+><span class="badge bg-danger">Danger</span>
+><span class="badge bg-warning">Warning</span>
+><span class="badge bg-info">Info</span>
+><span class="badge bg-light">Light</span>
+><span class="badge bg-dark">Dark</span>
+><span class="badge rounded-pill bg-primary">Primary</span>
+><span class="badge rounded-pill bg-secondary">Secondary</span>
+><span class="badge rounded-pill bg-success">Success</span>
+><span class="badge rounded-pill bg-danger">Danger</span>
+><span class="badge rounded-pill bg-warning">Warning</span>
+><span class="badge rounded-pill bg-info">Info</span>
+><span class="badge rounded-pill bg-light">Light</span>
+><span class="badge rounded-pill bg-dark">Dark</span>
+>
+><button type="button" class="btn btn-primary">
+>  Messages <span class="badge bg-danger">4</span>
 ></button>
 >```
