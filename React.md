@@ -4,7 +4,7 @@
 
 ### Install all components used in this project
 >```cmd
-npm i react-router-dom jquery sass
+>npm i react-router-dom jquery sass
 >```
 
 ### react-router-dom
