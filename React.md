@@ -2,6 +2,11 @@
 
 # Components
 
+### Install all components used in this project
+>```cmd
+npm i react-router-dom jquery sass
+>```
+
 ### react-router-dom
 ![React Router Dom Logo](https://reactrouter.com/_brand/react-router-stacked-color-inverted.png)
 >```cmd
