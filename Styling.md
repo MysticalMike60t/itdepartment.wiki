@@ -24,3 +24,95 @@ For Example...
 > ```
 
 That is just the basic syntax of SASS. There is a lot of functionality inside of SASS.
+
+# Bootstrap
+
+We do not use this in our project at this time.
+
+### How to make a full-width container
+>```html
+><div class="container-fluid"></div>
+>```
+### Add padding
+>```html
+><div class="container-fluid pt-5"></div>
+>```
+### Buttons
+>```html
+><button type="button" class="btn">Basic</button>
+><button type="button" class="btn btn-primary">Primary</button>
+><button type="button" class="btn btn-secondary">Secondary</button>
+><button type="button" class="btn btn-success">Success</button>
+><button type="button" class="btn btn-info">Info</button>
+><button type="button" class="btn btn-warning">Warning</button>
+><button type="button" class="btn btn-danger">Danger</button>
+><button type="button" class="btn btn-dark">Dark</button>
+><button type="button" class="btn btn-light">Light</button>
+><button type="button" class="btn btn-link">Link</button>
+><button type="button" class="btn btn-outline-primary">Primary</button>
+><button type="button" class="btn btn-outline-secondary">Secondary</button>
+><button type="button" class="btn btn-outline-success">Success</button>
+><button type="button" class="btn btn-outline-info">Info</button>
+><button type="button" class="btn btn-outline-warning">Warning</button>
+><button type="button" class="btn btn-outline-danger">Danger</button>
+><button type="button" class="btn btn-outline-dark">Dark</button>
+><button type="button" class="btn btn-outline-light text-dark">Light</button>
+><button type="button" class="btn btn-primary btn-lg">Large</button>
+><button type="button" class="btn btn-primary btn-sm">Small</button>
+><button type="button" class="btn btn-primary active">Active Primary</button>
+><button type="button" class="btn btn-primary" disabled>Disabled Primary</button>
+>
+><div class="d-grid">
+>  <button type="button" class="btn btn-primary btn-block">Full-Width Button</button>
+></div>
+>
+><div class="d-grid gap-3">
+>  <button type="button" class="btn btn-primary btn-block">Full-Width Button</button>
+>  <button type="button" class="btn btn-primary btn-block">Full-Width Button</button>
+>  <button type="button" class="btn btn-primary btn-block">Full-Width Button</button>
+></div>
+>
+><button class="btn btn-primary">
+>  <span class="spinner-border spinner-border-sm"></span>
+></button>
+>
+><button class="btn btn-primary">
+>  <span class="spinner-border spinner-border-sm"></span>
+>  Loading..
+></button>
+>
+><button class="btn btn-primary" disabled>
+>  <span class="spinner-border spinner-border-sm"></span>
+>  Loading..
+></button>
+>
+><button class="btn btn-primary" disabled>
+>  <span class="spinner-grow spinner-grow-sm"></span>
+>  Loading..
+></button>
+>```
+### Badges
+>```html
+><h1>Example heading <span class="badge bg-secondary">New</span></h1>
+>
+><span class="badge bg-primary">Primary</span>
+><span class="badge bg-secondary">Secondary</span>
+><span class="badge bg-success">Success</span>
+><span class="badge bg-danger">Danger</span>
+><span class="badge bg-warning">Warning</span>
+><span class="badge bg-info">Info</span>
+><span class="badge bg-light">Light</span>
+><span class="badge bg-dark">Dark</span>
+><span class="badge rounded-pill bg-primary">Primary</span>
+><span class="badge rounded-pill bg-secondary">Secondary</span>
+><span class="badge rounded-pill bg-success">Success</span>
+><span class="badge rounded-pill bg-danger">Danger</span>
+><span class="badge rounded-pill bg-warning">Warning</span>
+><span class="badge rounded-pill bg-info">Info</span>
+><span class="badge rounded-pill bg-light">Light</span>
+><span class="badge rounded-pill bg-dark">Dark</span>
+>
+><button type="button" class="btn btn-primary">
+>  Messages <span class="badge bg-danger">4</span>
+></button>
+>```
