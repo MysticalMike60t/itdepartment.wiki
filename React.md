@@ -1,8 +1,8 @@
 # 
 
-# Components
+# Packages
 
-### Install all components used in this project
+### Install all packages used in this project
 >```cmd
 >npm i react-router-dom jquery sass
 >```
