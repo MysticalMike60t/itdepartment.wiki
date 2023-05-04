@@ -1,2 +1,2 @@
-![Bootstrap Logo](https://www.xhtmlteam.com/blog/wp-content/uploads/2020/08/twitter-bootstrap-logo-2.png)
+![Bootstrap Logo](https://icons.getbootstrap.com/assets/img/icons-hero.png)
 ### Bootstrap is the most popular CSS Framework for developing responsive and mobile-first websites.
