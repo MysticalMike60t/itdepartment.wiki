@@ -4,7 +4,7 @@
 
 ### Install all packages used in this project
 >```cmd
->npm i react-router-dom jquery sass
+>npm i react-router-dom jquery sass firebase @mui/material @emotion/react @emotion/styled
 >```
 
 ### react-router-dom
@@ -23,4 +23,16 @@
 ![SASS Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sass_Logo_Color.svg/640px-Sass_Logo_Color.svg.png)
 >```cmd
 >npm i sass
+>```
+
+### firebase
+![Firebase Logo](https://cdn.dribbble.com/users/528264/screenshots/3140440/media/5f34fd1aa2ebfaf2cd548bafeb021c8f.png?compress=1&resize=400x300&vertical=top)
+>```cmd
+>npm i firebase
+>```
+
+### mui
+![MUI Logo](https://seeklogo.com/images/M/mui-logo-56F171E991-seeklogo.com.png)
+>```cmd
+>npm i @mui/material @emotion/react @emotion/styled
 >```
