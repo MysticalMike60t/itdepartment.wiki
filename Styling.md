@@ -11,6 +11,19 @@
 >rgb(240,240,240)
 >```
 
+Used In our code:
+>```sass
+>$main-it-color: #a71624;
+>$primary-1-dark: #941723;
+>$primary-1: $main-it-color;
+>$primary-1-light: #e7c7ca;
+>$primary-yellow: #f4e108;
+>$primary-2: #5386E4;
+>$primary-3: #6F58C9;
+>$dark-1: rgb(50,50,50);
+>$light-1: rgb(240,240,240);
+>```
+
 # Languages Used
 ## SASS
 
