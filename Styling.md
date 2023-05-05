@@ -1,3 +1,16 @@
+# Styling System
+## Colors
+>```sass
+>#a71624
+>#941723
+>#e7c7ca
+>#f4e108
+>#5386E4
+>#6F58C9
+>rgb(50,50,50)
+>rgb(240,240,240)
+>```
+
 # Languages Used
 ## SASS
 
