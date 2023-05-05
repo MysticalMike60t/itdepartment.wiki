@@ -1,4 +1,5 @@
-# SASS
+# Languages Used
+## SASS
 
 I felt that CSS was too plain for this project, so I wrote my code using ***SASS***. SASS is a compiled language, which is compiled into CSS. SASS makes writing CSS way faster and easier to read. It allows you to write less code than if you were using plain CSS.
 
@@ -25,7 +26,7 @@ For Example...
 
 That is just the basic syntax of SASS. There is a lot of functionality inside of SASS.
 
-# Bootstrap
+## Bootstrap
 
 We do not use this in our project at this time.
 
