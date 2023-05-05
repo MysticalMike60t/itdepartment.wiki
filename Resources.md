@@ -1,0 +1,16 @@
+# Resources
+These are the resources that I used during the development of this website.
+## General
+>>### [Github](https://github.com)
+>>![Github Logo](https://developer.sas.com/github-resources/_jcr_content/par/styledcontainer_480618029/par/image.img.png/1558449533927.png)
+
+## Code
+>>### [W3Schools](https://www.w3schools.com)
+>>![W3Schools Logo](https://avatars.githubusercontent.com/u/77673807?v=4)
+
+## Generators
+>>### [Coolors](https://coolors.co)
+>>![Coolors Logo](https://ww1.freelogovectors.net/wp-content/uploads/2022/11/coolors-logo-freelogovectors.net_.png)
+>
+>>### [Webcode Tools](https://webcode.tools/generators/css)
+>>![Webcode Tools Logo](https://ph-files.imgix.net/338a76f0-de72-4890-bec9-1d812043a88f.png?auto=format)
