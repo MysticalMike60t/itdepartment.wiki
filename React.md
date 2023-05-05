@@ -7,31 +7,44 @@
 >npm i react-router-dom jquery sass firebase @mui/material @emotion/react @emotion/styled
 >```
 
-### react-router-dom
+## react-router-dom
 ![React Router Dom Logo](https://reactrouter.com/_brand/react-router-stacked-color-inverted.png)
 >```cmd
 >npm i react-router-dom
 >```
 
-### jquery
+## jquery
 ![jQuery Logo](https://avatars.githubusercontent.com/u/70142?s=280&v=4)
 >```cmd
 >npm i jquery
 >```
 
-### sass
+## sass
 ![SASS Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sass_Logo_Color.svg/640px-Sass_Logo_Color.svg.png)
 >```cmd
 >npm i sass
 >```
 
-### firebase
+## firebase
 ![Firebase Logo](https://cdn.dribbble.com/users/528264/screenshots/3140440/media/5f34fd1aa2ebfaf2cd548bafeb021c8f.png?compress=1&resize=400x300&vertical=top)
 >```cmd
 >npm i firebase
 >```
+### How to initiate
+#### Install Firebase CLI
+>```cmd
+>npm i -g firebase-tools
+>```
+#### Login Through Firebase CLI
+>```cmd
+>firebase login
+>```
+#### Initialize Firebase Project Inside of current directory
+>```cmd
+>firebase init
+>```
 
-### mui
+## mui
 ![MUI Logo](https://seeklogo.com/images/M/mui-logo-56F171E991-seeklogo.com.png)
 >```cmd
 >npm i @mui/material @emotion/react @emotion/styled
