@@ -69,6 +69,12 @@ Their site : [jquery.com](https://jquery.com)
 >npm i sass
 >```
 
+### How to use
+>Make file with ".scss" at the end
+>```
+>index.scss
+>```
+
 ### Links
 Their site : [SASS](https://sass-lang.com)
 
