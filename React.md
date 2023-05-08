@@ -13,6 +13,15 @@
 >npm i react-router-dom
 >```
 
+### Basic Structure
+>```js
+><Router>
+>   <Routes path="/">
+>      <Route path="home" element={<HomeElement />} />
+>   </Routes>
+></Router>
+>```
+
 ## jquery
 ![jQuery Logo](https://avatars.githubusercontent.com/u/70142?s=280&v=4)
 >```cmd
@@ -39,6 +48,7 @@
 >```cmd
 >firebase login
 >```
+
 #### Initialize Firebase Project Inside of current directory
 >```cmd
 >firebase init
