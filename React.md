@@ -14,7 +14,7 @@
 >```
 
 ### Basic Structure
->```js
+>```html
 ><Router>
 >   <Routes path="/">
 >      <Route path="home" element={<HomeElement />} />
