@@ -26,6 +26,20 @@
 ></Router>
 >```
 
+### Other Common Imports
+>```js
+>import { Link, Navigate } from "react-router-dom"; 
+>```
+#### Link
+>```html
+><Link to="/pathname">Link Text</Link>
+>```
+#### Navigate
+>```js
+>const navigate = Navigate();
+>navigate("/");
+>```
+
 ## jquery
 ![jQuery Logo](https://avatars.githubusercontent.com/u/70142?s=280&v=4)
 >```cmd
