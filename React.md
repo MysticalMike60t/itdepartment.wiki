@@ -12,6 +12,10 @@
 >```cmd
 >npm i react-router-dom
 >```
+### Imports
+>```
+>import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+>```
 
 ### Basic Structure
 >```html
