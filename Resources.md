@@ -17,6 +17,9 @@ These are the resources that I used during the development of this website.
 >>### [W3Schools](https://www.w3schools.com)
 >>![W3Schools Logo](https://avatars.githubusercontent.com/u/77673807?v=4)
 
+>>### [Stack Overflow](https://stackoverflow.com)
+>>![Stack Overflow Logo](https://cdn.sstatic.net/Sites/stackoverflow/Img/apple-touch-icon@2.png?v=73d79a89bded)
+
 ## Generators
 >>### [Coolors](https://coolors.co)
 >>![Coolors Logo](https://ww1.freelogovectors.net/wp-content/uploads/2022/11/coolors-logo-freelogovectors.net_.png)
