@@ -41,7 +41,7 @@ For Example...
 > ```
 
 > In index.scss (SASS):
-> ```scss
+> ```sass
 > body {
 >   background: red;
 >   .header {
