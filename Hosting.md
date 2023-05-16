@@ -1,6 +1,5 @@
-# Hosting
 We currently use [***Netlify***](https://netlify.com) as our hosting provider.
-## Settings
+# Settings
 ### Deploys
 We currently use the auto-deployment method, which updates the site every time there is a commit to the main branch on GitHub.
 ### Domain
