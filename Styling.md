@@ -1,17 +1,6 @@
 # Styling System
-## Colors
->```sass
->#a71624
->#941723
->#e7c7ca
->#f4e108
->#5386E4
->#6F58C9
->rgb(50,50,50)
->rgb(240,240,240)
->```
 
-Used In our code:
+Colors used In our code:
 >```sass
 >$main-it-color: #a71624;
 >$primary-1-dark: #941723;
@@ -22,6 +11,13 @@ Used In our code:
 >$primary-3: #6F58C9;
 >$dark-1: rgb(50,50,50);
 >$light-1: rgb(240,240,240);
+>$green-1: rgba(64, 197, 121, 0.95);
+>$green-1-t: rgba(90, 241, 155, 0.705);
+>$green-2: #0b4223;
+>$red-1: #D64550;
+>$red-2: #ff7e89a2;
+>$red-3: #c74953bb;
+>$red-4: #571a1f;
 >```
 
 # Languages Used
