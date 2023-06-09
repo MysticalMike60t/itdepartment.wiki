@@ -48,6 +48,8 @@ For Example...
 
 That is just the basic syntax of SASS. There is a lot of functionality inside of SASS.
 
+<!--
+
 ## Bootstrap
 
 We do not use this in our project at this time.
@@ -139,3 +141,5 @@ We do not use this in our project at this time.
 >  Messages <span class="badge bg-danger">4</span>
 ></button>
 >```
+
+-->
