@@ -5,7 +5,7 @@ Our current domain provider for [itdepartment.cf](https://itdepartment.cf) is [f
 >{
 >   "subdomains": [
 >      {
->         ""
+>         "development"
 >      }
 >   ]
 >}
